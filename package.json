@@ -1,0 +1,19 @@
+{
+  "name": "zephyr-difficulty-adjuster",
+  "version": "1.0.0",
+  "description": "Auto-adjusts XMRig worker difficulty based on Zephyr network readings",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "axios": "1.6.7",
+    "axios-retry": "3.2.0",
+    "cheerio": "1.0.0-rc.12",
+    "dotenv": "16.3.1"
+  },
+  "keywords": ["zephyr", "xmrig", "difficulty", "mining"],
+  "author": "Chris Berry",
+  "license": "ISC"
+}
